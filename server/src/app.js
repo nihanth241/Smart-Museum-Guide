@@ -19,6 +19,9 @@ import staffRoutes from './routes/staff.js';
 
 export function createApp() {
   const app = express();
+  if (env.isVercel) {
+    app.set('trust proxy', 1);
+  }
 
   app.use(
     helmet({
