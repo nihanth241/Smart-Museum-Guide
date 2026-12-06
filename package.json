@@ -1,0 +1,20 @@
+{
+  "name": "smart-museum-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "description": "Smart Museum Guide with QR/NFC exhibit tags, online ticketing, and gate validation",
+  "scripts": {
+    "dev": "concurrently -n SERVER,CLIENT -c blue,gold \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server run test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
